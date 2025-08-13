@@ -1,0 +1,261 @@
+.kottadoda{
+    width: 100%;
+    height: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.ogil{
+    width: 240px;
+    height: 240px;
+    background-color: #995DB5;
+     border-radius: 8px;
+   border: 1px;
+   margin: 49px;
+   display: flex;
+   gap: 8px;
+   padding: 8px;
+
+}
+.nevara1{
+     background-color: #F7941F;
+     width: 50px;
+     height: 50px;
+     border-radius: 8px;
+   border: 1px;
+}
+.ogil2{
+   width: 240px;
+   height: 240px;
+   background-color: #995DB5;
+   border-radius: 8px;
+   border: 1px;
+  margin: 49px;
+   display: flex;
+   gap: 8px;
+   padding: 8px;
+   flex-direction: column;
+}
+.nevara2{
+     background-color: #F7941F;
+     width: 50px;
+     height: 50px;
+     border-radius: 8px;
+   border: 1px;
+   
+}
+.ogil3{
+   width: 240px;
+   height: 240px;
+   background-color: #995DB5;
+   border-radius: 8px;
+   border: 1px;
+   margin: 49px;
+   display: flex;
+   gap: 8px;
+   padding: 8px;
+   flex-direction: row;
+   flex-wrap: wrap;
+   align-content: flex-start;
+}
+.nevara3{
+     background-color: #F7941F;
+     width: 50px;
+     height: 50px;
+     border-radius: 8px;
+   border: 1px;
+
+}
+.ogil4{
+   width: 240px;
+   height: 240px;
+   background-color: #995DB5;
+   border-radius: 8px;
+   border: 1px;
+   margin: 49px;
+   display: flex;
+   gap: 39px;
+   padding: 8px;
+   flex-direction: row;
+  
+}
+.nevara4{
+     background-color: #F7941F;
+     width: 50px;
+     height: 50px;
+     border-radius: 8px;
+   border: 1px;
+
+}
+.ogil5{
+   width: 240px;
+   height: 240px;
+   background-color: #995DB5;
+   border-radius: 8px;
+   border: 1px;
+   margin: 49px;
+   display: flex;
+   gap: 8px;
+   padding: 8px;
+   flex-direction: row;
+
+}
+.nevara5{
+     background-color: #F7941F;
+     width: 50px;
+     height: 50px;
+     border-radius: 8px;
+   border: 1px;
+
+}
+.ogil6{
+   width: 240px;
+   height: 240px;
+   background-color: #995DB5;
+   border-radius: 8px;
+   border: 1px;
+   margin: 49px;
+   display: flex;
+   gap: 8px;
+   padding: 8px;
+    flex-direction: row-reverse;
+
+}
+.nevara6{
+     background-color: #F7941F;
+     width: 50px;
+     height: 50px;
+     border-radius: 8px;
+   border: 1px;
+
+}
+.ogil7{
+   width: 240px;
+   height: 240px;
+   background-color: #995DB5;
+   border-radius: 8px;
+   border: 1px;
+   margin: 49px;
+   display: flex;
+   gap: 8px;
+   padding: 8px;
+    justify-content: center;
+
+}
+.nevara7{
+     background-color: #F7941F;
+     width: 50px;
+     height: 50px;
+     border-radius: 8px;
+   border: 1px;
+
+}
+.ogil8{
+   width: 240px;
+   height: 240px;
+   background-color: #995DB5;
+   border-radius: 8px;
+   border: 1px;
+   margin: 49px;
+   display: flex;
+   gap: 8px;
+   padding: 8px;
+    justify-content: space-between;
+
+}
+.nevara8{
+     background-color: #F7941F;
+     width: 50px;
+     height: 50px;
+     border-radius: 8px;
+   border: 1px;
+
+}
+.ogil9{
+   width: 240px;
+   height: 240px;
+   background-color: #995DB5;
+   border-radius: 8px;
+   border: 1px;
+   margin: 49px;
+   display: flex;
+   gap: 8px;
+   padding: 8px;
+   flex-direction: row;
+
+}
+.nevara9{
+     background-color: #F7941F;
+     width: 50px;
+     height: 50px;
+     border-radius: 8px;
+   border: 1px;
+
+}
+.ogil10{
+   width: 240px;
+   height: 240px;
+   background-color: #995DB5;
+   border-radius: 8px;
+   border: 1px;
+   margin: 49px;
+   display: flex;
+   gap: 8px;
+   padding: 8px;
+   flex-direction: row;
+  align-items:  flex-end;
+   
+
+}
+.nevara10{
+     background-color: #F7941F;
+     width: 50px;
+     height: 50px;
+     border-radius: 8px;
+   border: 1px;
+
+}
+.ogil11{
+   width: 240px;
+   height: 240px;
+   background-color: #995DB5;
+   border-radius: 8px;
+   border: 1px;
+   margin: 49px;
+   display: flex;
+   gap: 8px;
+   padding: 8px;
+   justify-content: flex-start;
+   align-items: center;
+
+}
+.nevara11{
+     background-color: #F7941F;
+     width: 50px;
+     height: 50px;
+     border-radius: 8px;
+   border: 1px;
+
+}
+.ogil12{
+   width: 240px;
+   height: 240px;
+   background-color: #995DB5;
+   border-radius: 8px;
+   border: 1px;
+   margin: 49px;
+   display: flex;
+   gap: 8px;
+   padding: 8px;
+   justify-content: space-around;
+
+}   
+.nevara12{
+     background-color: #F7941F;
+     width: 50px;
+     height: 50px;
+     border-radius: 8px;
+   border: 1px;
+
+}
